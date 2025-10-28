@@ -26,7 +26,7 @@ Each query runs directly in SSMS without creating any extra tables.
 The dataset used in this project is **Online Retail II** from the UCI Machine Learning Repository.
 
 Download it here:
-🔗 [Online Retail II Dataset (UCI)](https://archive.ics.uci.edu/ml/datasets/Online+Retail+II)
+🔗 [Online Retail II Dataset (KAGGLE)](https://www.kaggle.com/datasets/lakshmi25npathi/online-retail-dataset)
 
 After downloading, import it into SQL Server Studio as shown in the steps.
 
