@@ -3,7 +3,6 @@
 This task analyzes online sales performance over time using SQL queries in Microsoft SQL Server.
 
 ## Files
-- `task6_online_retail_sales.csv` – Dataset
 - `task6_sales_trend.sql` – all SQL queries
 - `screenshots/` – output images from SSMS
 - `README.md` – project summary
@@ -22,3 +21,12 @@ This task analyzes online sales performance over time using SQL queries in Micro
 Dataset used: **Online Retail Dataset (Kaggle)**  
 Table name: `dbo.online_retail_II`  
 Each query runs directly in SSMS without creating any extra tables.
+
+## Dataset
+The dataset used in this project is **Online Retail II** from the UCI Machine Learning Repository.
+
+Download it here:
+🔗 [Online Retail II Dataset (UCI)](https://archive.ics.uci.edu/ml/datasets/Online+Retail+II)
+
+After downloading, import it into SQL Server Studio as shown in the steps.
+
